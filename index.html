@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Corpo em Forma — Página de Vendas</title>
+  <style>
+    :root{--accent:#ff6b6b;--bg:#f7f7f8;--maxw:980px;font-family:Inter, system-ui, Arial, sans-serif}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:24px}
+    .hero{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+    .card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(15,15,15,0.06);flex:1}
+    h1{margin:0 0 10px;font-size:28px}
+    h3{margin-top:0}
+    p.lead{margin:0 0 14px;color:#333}
+    .bullets{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:12px 0}
+    .bullets li{list-style:none;padding:8px 0}
+    .testimonials{margin-top:18px}
+    .faq{margin-top:18px;background:#fff;padding:16px;border-radius:10px}
+    footer{margin-top:28px;font-size:13px;color:#666}
+    @media(max-width:700px){h1{font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="card" style="flex:1.1">
+        <h1>Emagreça com saúde e recupere sua confiança — resultados visíveis em semanas</h1>
+        <p class="lead">Ferramenta ideal para quem busca queima de gordura acelerada, mais foco nos treinos e um corpo definido.</p>
+        <img src="https://via.placeholder.com/600x340?text=Imagem+do+Produto" alt="Produto Corpo em Forma" style="width:100%;border-radius:8px;margin:12px 0" />
+        <ul class="bullets">
+          <li>✅ Acelera o metabolismo e queima gordura</li>
+          <li>✅ Reduz a sensação de fome e a vontade de petiscar</li>
+          <li>✅ Mais energia e foco para os treinos</li>
+          <li>✅ Ajuda na definição muscular quando aliado à dieta e treino</li>
+          <li>✅ Ingredientes testados e de qualidade</li>
+        </ul>
+        <div class="testimonials">
+          <h3>Depoimentos de clientes</h3>
+          <p>“Perdi 6 kg em 8 semanas e tenho mais disposição. Super recomendo!” — Ana, 32</p>
+          <p>“Melhorou meu foco no treino e minha cintura diminuiu.” — Carlos, 28</p>
+          <p>“Finalmente consegui manter a disciplina e emagrecer com saúde!” — Juliana, 35</p>
+        </div>
+      </div>
+
+      <aside class="card" style="flex:0.6;min-width:260px">
+        <h3>Como funciona</h3>
+        <ol>
+          <li>Tome 1 cápsula antes do café da manhã (ou conforme instruções)</li>
+          <li>Combine com alimentação equilibrada e 3x/semana de atividade física</li>
+          <li>Note aumento de energia e redução da fome nas primeiras semanas</li>
+        </ol>
+
+        <div style="margin-top:18px">
+          <h3>Garantia</h3>
+          <p>Garantia de 7 dias: se não gostar, devolvemos 100% do valor (após verificação).</p>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3>Perguntas frequentes</h3>
+          <p><strong>Tem efeitos colaterais?</strong> Ingredientes naturais; consulte seu médico se estiver grávida, amamentando ou em uso de medicamentos.</p>
+          <p><strong>Quanto tempo até ver resultado?</strong> Varia por pessoa; a maioria nota mudanças em 2–4 semanas com dieta e treino.</p>
+          <p><strong>Posso tomar com outros suplementos?</strong> Consulte um profissional de saúde.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© <span id="ano"></span> Corpo em Forma. Endereço | Contato | Política de Privacidade</p>
+    </footer>
+  </div>
+
+  <script>document.getElementById('ano').innerText=new Date().getFullYear()</script>
+</body>
+</html>
